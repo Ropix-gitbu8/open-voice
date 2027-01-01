@@ -1,0 +1,22 @@
+Open Voice
+Copyright (c) 2027 Open Voice contributors
+Licensed under the MIT License. See LICENSE.
+
+This project uses third-party software:
+
+RNNoise
+Copyright (c) 2007-2017, 2024 Jean-Marc Valin
+Copyright (c) 2023 Amazon
+Copyright (c) 2017, Mozilla
+Copyright (c) 2005-2017, Xiph.Org Foundation
+Copyright (c) 2003-2004, Mark Borgerding
+Licensed under the BSD 3-Clause license. See third_party/rnnoise/COPYING.
+
+Steinberg VST 3 SDK
+Copyright (c) 2026 Steinberg Media Technologies GmbH
+Licensed under the MIT License. See third_party/vst3sdk/LICENSE.txt.
+
+VST is a trademark of Steinberg Media Technologies GmbH.
+Elgato and Wave Link are trademarks of Corsair Memory Inc.
+Open Voice is an independent plugin. It is not affiliated with Elgato,
+Corsair, or ai-coustics.

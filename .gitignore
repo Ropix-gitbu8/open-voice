@@ -1,0 +1,10 @@
+/build/
+/dist/
+/testdata/
+/tools/
+*.obj
+*.o
+*.a
+*.exe
+.DS_Store
+Thumbs.db
